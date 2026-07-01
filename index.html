@@ -9,83 +9,108 @@
 
 <body>
 
-  <header>
+  <header class="nav">
     <div class="container">
-      <h1 class="logo">Neşe Sökmen</h1>
+      <div class="logo">Neşe Sökmen</div>
       <nav>
-        <a href="#about">About</a>
-        <a href="#blog">Blog</a>
-        <a href="#newsletter">Newsletter</a>
+        <a href="#writing">Writing</a>
+        <a href="#story">Story</a>
+        <a href="#newsletter">Letters</a>
       </nav>
     </div>
   </header>
 
+  <!-- HERO / STORY INTRO -->
   <section class="hero">
     <div class="container">
-      <h2>Building a life, one intentional choice at a time.</h2>
-      <p>
-        Stories about growth, immigration, relationships, career, and becoming the woman you want to be.
+
+      <p class="kicker">Essayist • Storyteller • Observer of life</p>
+
+      <h1>
+        It took me 20 years to understand that life takes time.
+      </h1>
+
+      <p class="subtext">
+        I moved to Canada at 17. I didn’t know much about life, but I knew I wanted to build one that felt meaningful.
+        This is a collection of reflections on becoming, belonging, and learning to build a life you don’t need to escape from.
       </p>
-      <a href="#blog" class="btn">Read the Blog</a>
+
     </div>
   </section>
 
-  <section id="featured">
+  <!-- FEATURED ESSAY -->
+  <section id="writing" class="section">
     <div class="container">
-      <h3>Featured Essay</h3>
-      <article class="card">
-        <h4>It Took Me 20 Years to Figure Out That Life Takes Time</h4>
-        <p>A reflection on growing up, moving to Canada at 17, and learning that success is built slowly.</p>
-        <a href="#">Read more →</a>
+
+      <h2>Featured Essay</h2>
+
+      <article class="card featured">
+        <h3>It Took Me 20 Years to Figure Out That Life Takes Time</h3>
+        <p>
+          A reflection on growing up, starting over in Canada, and learning that there is no timeline for becoming who you are meant to be.
+        </p>
+        <a href="#">Read essay →</a>
       </article>
-    </div>
-  </section>
-
-  <section id="blog">
-    <div class="container">
-      <h3>Latest Essays</h3>
 
       <div class="grid">
 
         <div class="card">
-          <h4>Starting Over at 17</h4>
-          <p>What it feels like to begin again in a new country.</p>
+          <h3>Starting Over at 17</h3>
+          <p>What it means to rebuild your life in a new country.</p>
         </div>
 
         <div class="card">
-          <h4>Choosing Intentionality</h4>
-          <p>Why slowing down changed everything.</p>
+          <h3>The Illusion of Being Behind</h3>
+          <p>Why comparison steals time from your life.</p>
         </div>
 
         <div class="card">
-          <h4>Lessons About Money</h4>
-          <p>What I learned about stability and independence.</p>
+          <h3>Learning to Trust Time</h3>
+          <p>Patience as a form of self-respect.</p>
         </div>
 
       </div>
+
     </div>
   </section>
 
-  <section id="about">
+  <!-- PERSONAL STORY SECTION -->
+  <section id="story" class="story">
     <div class="container">
-      <h3>About Me</h3>
+
+      <h2>About This Space</h2>
+
       <p>
-        I moved to Canada at 17 with big dreams and very little certainty.
-        Over the past two decades, I’ve been learning how to build a life that feels meaningful,
-        intentional, and deeply my own.
+        I didn’t set out to build a personal brand. I set out to understand my own life.
       </p>
+
+      <p>
+        Over time, I realized that writing helps me make sense of the journey — the immigration, the friendships,
+        the career decisions, the uncertainty, and the quiet moments of growth that don’t always look like progress.
+      </p>
+
+      <p>
+        This site is not advice. It is observation. A record of becoming.
+      </p>
+
     </div>
   </section>
 
-  <section id="newsletter">
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="newsletter">
     <div class="container">
-      <h3>Letters from Neşe</h3>
-      <p>Monthly reflections on life, growth, and becoming.</p>
+
+      <h2>Letters from Neşe</h2>
+
+      <p>
+        Once a month, I share a personal reflection on life, growth, and the process of becoming.
+      </p>
 
       <form>
-        <input type="email" placeholder="Your email address" required />
+        <input type="email" placeholder="Your email address" />
         <button type="submit">Subscribe</button>
       </form>
+
     </div>
   </section>
 
@@ -95,6 +120,5 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
